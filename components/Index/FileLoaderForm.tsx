@@ -120,7 +120,7 @@ export const FileLoaderForm = (
   }
 
   const saveEmbeddings = async (indexId: string, fileType: string) => {
-    await fetch('/api/embedding', {
+    await fetch('/api/embeddings/file', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
